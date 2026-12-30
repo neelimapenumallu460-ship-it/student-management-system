@@ -1,0 +1,10 @@
+STU101|Megana Medisetti|63|Kesavaram|Python
+STU102|Neelima Penumallu|19|Tuni|AI
+STU103|Maha Lakshmi|20|Vizag|ML
+STU104|Rajitha|19|Kakinada|CS
+STU105|Punyavathi|18|Rajamundry|FS
+STU106|Varnitha|45|Anakapalle|Java
+STU107|Prasanna|17|Chitoor|DS
+STU108|Navya|18|Vijayawada|CA
+STU109|Sasi Kala|17|Amaravathi|C++
+STU110|Unknown|18|USA|C
